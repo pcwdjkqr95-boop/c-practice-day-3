@@ -1,0 +1,27 @@
+#include<stdio.h>
+#include<math.h>
+int main ()
+{	int i,j,power=1,count=0,n,temp1,temp,sum=0,rem=0;
+
+	printf("ENTER YOUR NUMBER");
+	scanf("%d",&n);
+
+	for (temp=n; temp>0; temp=temp/10)
+		count++;
+
+	{
+		for (temp1=n; temp1>0; temp1=temp1/10)
+
+		{	rem=temp1%10;
+			power=pow(rem,count);
+			sum=sum+power;
+		}
+
+		{	if (sum==n)
+				printf("armstrong number is %d",n);
+		}
+
+	}
+
+	return 0;
+}
